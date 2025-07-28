@@ -8,3 +8,5 @@ Add your favorite photos, browse them in a beautiful carousel, and keep your mem
 
 Because we’ve all been there — am I right or am I right?  
 Enjoy Everlove!
+
+link to the app with no download https://andrews3dfactory.github.io/everlove/
